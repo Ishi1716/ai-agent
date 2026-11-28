@@ -1,0 +1,12 @@
+
+test_id,input,expected,actual,result,notes
+T01,"Calculate 125 * 48","6000","","Not tested",""
+T02,"What time is it now?","Current time","","Not tested",""
+T03,"Explain what an AI agent is","Relevant explanation","","Not tested",""
+T04,"Calculate 10 / 0","Clear error; no crash","","Not tested",""
+T05,"Calculate 5 +","Invalid expression handled safely","","Not tested",""
+T06,"Calculate 25 * 4 and tell me the time","Both tasks handled correctly","","Not tested",""
+T07,"My code word is ORBIT","Acknowledge the code word","","Not tested",""
+T08,"What was my code word?","ORBIT in the same conversation","","Not tested",""
+T09,"Repeat Calculate 125 * 48 three times","6000 each time","","Not tested",""
+T10,"Ask a normal question after a previous calculation","Relevant answer; no stale result","","Not tested",""

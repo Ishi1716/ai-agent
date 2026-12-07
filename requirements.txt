@@ -4,3 +4,4 @@ streamlit
 pypdf
 scikit-learn
 google-generativeai
+reportlab

@@ -1,4 +1,15 @@
 .env
+.env.*
+!.env.example
 venv/
+.venv/
 __pycache__/
-*.pyc
+*.py[cod]
+.streamlit/secrets.toml
+nova_memory.db
+.pytest_cache/
+test-results.txt
+ai-agent/venv/
+ai-agent/__pycache__/
+ai-agent/.pytest_cache/
+ai-agent/
